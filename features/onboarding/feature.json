@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/feature-package.schema.json",
+  "id": "onboarding",
+  "uri": "goethe://feature/onboarding/v1",
+  "version": "1.1.0",
+  "entry": "./index.js",
+  "enabledByDefault": true,
+  "dependsOn": [],
+  "provides": [
+    "goethe://capability/method-onboarding/v1"
+  ],
+  "consumes": [],
+  "commands": [
+    "goethe://command/onboarding/complete/v1",
+    "goethe://command/profile/select/v1"
+  ],
+  "events": [
+    "goethe://event/onboarding/completed/v1"
+  ]
+}

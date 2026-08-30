@@ -1,0 +1,1309 @@
+{
+  "$schema": "../schemas/cards.schema.json",
+  "version": "1.1.0",
+  "level": "B1",
+  "language": "de",
+  "source": "goethe-core-deck",
+  "cards": [
+    {
+      "id": "noun-01",
+      "deck": "nouns",
+      "topic": "mieszkanie",
+      "type": "noun",
+      "pl": "mieszkanie",
+      "de": "die Wohnung, die Wohnungen",
+      "answer": "die Wohnung, die Wohnungen",
+      "audio": "die Wohnung",
+      "contextDe": "Wir suchen eine größere Wohnung.",
+      "contextPl": "Szukamy większego mieszkania.",
+      "accepted": [
+        "die wohnung",
+        "die wohnung die wohnungen",
+        "wohnung"
+      ],
+      "tags": [
+        "mieszkanie",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-02",
+      "deck": "nouns",
+      "topic": "mieszkanie",
+      "type": "noun",
+      "pl": "umowa najmu",
+      "de": "der Mietvertrag, die Mietverträge",
+      "answer": "der Mietvertrag, die Mietverträge",
+      "audio": "der Mietvertrag",
+      "contextDe": "Bitte lesen Sie den Mietvertrag genau.",
+      "contextPl": "Proszę dokładnie przeczytać umowę najmu.",
+      "accepted": [
+        "der mietvertrag",
+        "der mietvertrag die mietverträge",
+        "mietvertrag"
+      ],
+      "tags": [
+        "mieszkanie",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-03",
+      "deck": "nouns",
+      "topic": "urząd",
+      "type": "noun",
+      "pl": "wniosek",
+      "de": "der Antrag, die Anträge",
+      "answer": "der Antrag, die Anträge",
+      "audio": "der Antrag",
+      "contextDe": "Den Antrag können Sie online ausfüllen.",
+      "contextPl": "Wniosek można wypełnić online.",
+      "accepted": [
+        "der antrag",
+        "der antrag die anträge",
+        "antrag"
+      ],
+      "tags": [
+        "urząd",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-04",
+      "deck": "nouns",
+      "topic": "urząd",
+      "type": "noun",
+      "pl": "pozwolenie",
+      "de": "die Genehmigung, die Genehmigungen",
+      "answer": "die Genehmigung, die Genehmigungen",
+      "audio": "die Genehmigung",
+      "contextDe": "Für den Umbau brauchen wir eine Genehmigung.",
+      "contextPl": "Do przebudowy potrzebujemy pozwolenia.",
+      "accepted": [
+        "die genehmigung",
+        "die genehmigung die genehmigungen",
+        "genehmigung"
+      ],
+      "tags": [
+        "urząd",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-05",
+      "deck": "nouns",
+      "topic": "praca",
+      "type": "noun",
+      "pl": "doświadczenie zawodowe",
+      "de": "die Berufserfahrung, die Berufserfahrungen",
+      "answer": "die Berufserfahrung, die Berufserfahrungen",
+      "audio": "die Berufserfahrung",
+      "contextDe": "Für diese Stelle ist Berufserfahrung wichtig.",
+      "contextPl": "Na tym stanowisku ważne jest doświadczenie zawodowe.",
+      "accepted": [
+        "die berufserfahrung",
+        "die berufserfahrung die berufserfahrungen",
+        "berufserfahrung"
+      ],
+      "tags": [
+        "praca",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-06",
+      "deck": "nouns",
+      "topic": "praca",
+      "type": "noun",
+      "pl": "ogłoszenie o pracę",
+      "de": "die Stellenanzeige, die Stellenanzeigen",
+      "answer": "die Stellenanzeige, die Stellenanzeigen",
+      "audio": "die Stellenanzeige",
+      "contextDe": "Ich habe die Stellenanzeige gestern gelesen.",
+      "contextPl": "Wczoraj przeczytałem ogłoszenie o pracę.",
+      "accepted": [
+        "die stellenanzeige",
+        "die stellenanzeige die stellenanzeigen",
+        "stellenanzeige"
+      ],
+      "tags": [
+        "praca",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-07",
+      "deck": "nouns",
+      "topic": "praca",
+      "type": "noun",
+      "pl": "wynagrodzenie",
+      "de": "das Gehalt, die Gehälter",
+      "answer": "das Gehalt, die Gehälter",
+      "audio": "das Gehalt",
+      "contextDe": "Das Gehalt wird am Monatsende überwiesen.",
+      "contextPl": "Wynagrodzenie jest przelewane pod koniec miesiąca.",
+      "accepted": [
+        "das gehalt",
+        "das gehalt die gehälter",
+        "gehalt"
+      ],
+      "tags": [
+        "praca",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-08",
+      "deck": "nouns",
+      "topic": "edukacja",
+      "type": "noun",
+      "pl": "wykształcenie",
+      "de": "die Ausbildung, die Ausbildungen",
+      "answer": "die Ausbildung, die Ausbildungen",
+      "audio": "die Ausbildung",
+      "contextDe": "Nach der Schule begann sie eine Ausbildung.",
+      "contextPl": "Po szkole rozpoczęła naukę zawodu.",
+      "accepted": [
+        "die ausbildung",
+        "die ausbildung die ausbildungen",
+        "ausbildung"
+      ],
+      "tags": [
+        "edukacja",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-09",
+      "deck": "nouns",
+      "topic": "zdrowie",
+      "type": "noun",
+      "pl": "badanie",
+      "de": "die Untersuchung, die Untersuchungen",
+      "answer": "die Untersuchung, die Untersuchungen",
+      "audio": "die Untersuchung",
+      "contextDe": "Die Untersuchung dauert etwa zwanzig Minuten.",
+      "contextPl": "Badanie trwa około dwudziestu minut.",
+      "accepted": [
+        "die untersuchung",
+        "die untersuchung die untersuchungen",
+        "untersuchung"
+      ],
+      "tags": [
+        "zdrowie",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-10",
+      "deck": "nouns",
+      "topic": "zdrowie",
+      "type": "noun",
+      "pl": "recepta",
+      "de": "das Rezept, die Rezepte",
+      "answer": "das Rezept, die Rezepte",
+      "audio": "das Rezept",
+      "contextDe": "Die Ärztin schreibt mir ein Rezept.",
+      "contextPl": "Lekarka wypisuje mi receptę.",
+      "accepted": [
+        "das rezept",
+        "das rezept die rezepte",
+        "rezept"
+      ],
+      "tags": [
+        "zdrowie",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-11",
+      "deck": "nouns",
+      "topic": "podróż",
+      "type": "noun",
+      "pl": "połączenie",
+      "de": "die Verbindung, die Verbindungen",
+      "answer": "die Verbindung, die Verbindungen",
+      "audio": "die Verbindung",
+      "contextDe": "Gibt es eine direkte Verbindung nach Berlin?",
+      "contextPl": "Czy jest bezpośrednie połączenie do Berlina?",
+      "accepted": [
+        "die verbindung",
+        "die verbindung die verbindungen",
+        "verbindung"
+      ],
+      "tags": [
+        "podróż",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-12",
+      "deck": "nouns",
+      "topic": "podróż",
+      "type": "noun",
+      "pl": "opóźnienie",
+      "de": "die Verspätung, die Verspätungen",
+      "answer": "die Verspätung, die Verspätungen",
+      "audio": "die Verspätung",
+      "contextDe": "Der Zug hat zehn Minuten Verspätung.",
+      "contextPl": "Pociąg ma dziesięć minut opóźnienia.",
+      "accepted": [
+        "die verspätung",
+        "die verspätung die verspätungen",
+        "verspätung"
+      ],
+      "tags": [
+        "podróż",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-13",
+      "deck": "nouns",
+      "topic": "zakupy",
+      "type": "noun",
+      "pl": "paragon",
+      "de": "der Kassenbon, die Kassenbons",
+      "answer": "der Kassenbon, die Kassenbons",
+      "audio": "der Kassenbon",
+      "contextDe": "Bewahren Sie bitte den Kassenbon auf.",
+      "contextPl": "Proszę zachować paragon.",
+      "accepted": [
+        "der kassenbon",
+        "der kassenbon die kassenbons",
+        "kassenbon"
+      ],
+      "tags": [
+        "zakupy",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-14",
+      "deck": "nouns",
+      "topic": "finanse",
+      "type": "noun",
+      "pl": "rachunek / faktura",
+      "de": "die Rechnung, die Rechnungen",
+      "answer": "die Rechnung, die Rechnungen",
+      "audio": "die Rechnung",
+      "contextDe": "Die Rechnung muss bis Freitag bezahlt werden.",
+      "contextPl": "Rachunek trzeba opłacić do piątku.",
+      "accepted": [
+        "die rechnung",
+        "die rechnung die rechnungen",
+        "rechnung"
+      ],
+      "tags": [
+        "finanse",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-15",
+      "deck": "nouns",
+      "topic": "media",
+      "type": "noun",
+      "pl": "wiadomość",
+      "de": "die Nachricht, die Nachrichten",
+      "answer": "die Nachricht, die Nachrichten",
+      "audio": "die Nachricht",
+      "contextDe": "Ich schicke dir später eine Nachricht.",
+      "contextPl": "Wyślę ci później wiadomość.",
+      "accepted": [
+        "die nachricht",
+        "die nachricht die nachrichten",
+        "nachricht"
+      ],
+      "tags": [
+        "media",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-16",
+      "deck": "nouns",
+      "topic": "relacje",
+      "type": "noun",
+      "pl": "znajomy / znajoma",
+      "de": "der Bekannte / die Bekannte, die Bekannten",
+      "answer": "der Bekannte / die Bekannte, die Bekannten",
+      "audio": "der Bekannte, die Bekannte",
+      "contextDe": "Ein Bekannter hat mir die Firma empfohlen.",
+      "contextPl": "Znajomy polecił mi tę firmę.",
+      "accepted": [
+        "der bekannte die bekannte die bekannten",
+        "der bekannte",
+        "die bekannte"
+      ],
+      "tags": [
+        "relacje",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-17",
+      "deck": "nouns",
+      "topic": "środowisko",
+      "type": "noun",
+      "pl": "środowisko naturalne",
+      "de": "die Umwelt",
+      "answer": "die Umwelt (bez liczby mnogiej)",
+      "audio": "die Umwelt",
+      "contextDe": "Wir müssen die Umwelt besser schützen.",
+      "contextPl": "Musimy lepiej chronić środowisko.",
+      "accepted": [
+        "die umwelt",
+        "umwelt"
+      ],
+      "tags": [
+        "środowisko",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-18",
+      "deck": "nouns",
+      "topic": "społeczeństwo",
+      "type": "noun",
+      "pl": "zachowanie",
+      "de": "das Verhalten",
+      "answer": "das Verhalten (bez liczby mnogiej)",
+      "audio": "das Verhalten",
+      "contextDe": "Sein Verhalten war sehr freundlich.",
+      "contextPl": "Jego zachowanie było bardzo przyjazne.",
+      "accepted": [
+        "das verhalten",
+        "verhalten"
+      ],
+      "tags": [
+        "społeczeństwo",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-19",
+      "deck": "nouns",
+      "topic": "czas",
+      "type": "noun",
+      "pl": "termin",
+      "de": "der Termin, die Termine",
+      "answer": "der Termin, die Termine",
+      "audio": "der Termin",
+      "contextDe": "Ich möchte einen Termin vereinbaren.",
+      "contextPl": "Chciałbym umówić termin.",
+      "accepted": [
+        "der termin",
+        "der termin die termine",
+        "termin"
+      ],
+      "tags": [
+        "czas",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "noun-20",
+      "deck": "nouns",
+      "topic": "edukacja",
+      "type": "noun",
+      "pl": "umiejętność",
+      "de": "die Fähigkeit, die Fähigkeiten",
+      "answer": "die Fähigkeit, die Fähigkeiten",
+      "audio": "die Fähigkeit",
+      "contextDe": "Teamarbeit ist eine wichtige Fähigkeit.",
+      "contextPl": "Praca zespołowa jest ważną umiejętnością.",
+      "accepted": [
+        "die fähigkeit",
+        "die fähigkeit die fähigkeiten",
+        "fähigkeit"
+      ],
+      "tags": [
+        "edukacja",
+        "nouns",
+        "noun"
+      ]
+    },
+    {
+      "id": "gov-01",
+      "deck": "government",
+      "topic": "podróż",
+      "type": "cloze",
+      "pl": "Czekam na autobus.",
+      "de": "Ich warte auf den Bus.",
+      "promptDe": "Ich warte ___ den Bus. (warten)",
+      "answer": "auf + Akkusativ → auf den Bus",
+      "audio": "Ich warte auf den Bus.",
+      "contextDe": "Ich warte seit zehn Minuten auf den Bus.",
+      "contextPl": "Czekam na autobus od dziesięciu minut.",
+      "accepted": [
+        "auf den bus",
+        "auf + akkusativ",
+        "auf akkusativ"
+      ],
+      "tags": [
+        "podróż",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-02",
+      "deck": "government",
+      "topic": "praca",
+      "type": "cloze",
+      "pl": "Ubiegam się o to stanowisko.",
+      "de": "Ich bewerbe mich um diese Stelle.",
+      "promptDe": "Ich bewerbe mich ___ diese Stelle. (sich bewerben)",
+      "answer": "um + Akkusativ → um diese Stelle",
+      "audio": "Ich bewerbe mich um diese Stelle.",
+      "contextDe": "Sie bewirbt sich um eine Stelle im Marketing.",
+      "contextPl": "Ona ubiega się o stanowisko w marketingu.",
+      "accepted": [
+        "um diese stelle",
+        "um + akkusativ",
+        "um akkusativ"
+      ],
+      "tags": [
+        "praca",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-03",
+      "deck": "government",
+      "topic": "praca",
+      "type": "cloze",
+      "pl": "Uczestniczymy w spotkaniu.",
+      "de": "Wir nehmen an der Besprechung teil.",
+      "promptDe": "Wir nehmen ___ der Besprechung teil. (teilnehmen)",
+      "answer": "an + Dativ → an der Besprechung",
+      "audio": "Wir nehmen an der Besprechung teil.",
+      "contextDe": "Alle Mitarbeitenden nehmen an der Besprechung teil.",
+      "contextPl": "Wszyscy pracownicy uczestniczą w spotkaniu.",
+      "accepted": [
+        "an der besprechung",
+        "an + dativ",
+        "an dativ"
+      ],
+      "tags": [
+        "praca",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-04",
+      "deck": "government",
+      "topic": "relacje",
+      "type": "cloze",
+      "pl": "Myślę o mojej rodzinie.",
+      "de": "Ich denke an meine Familie.",
+      "promptDe": "Ich denke ___ meine Familie. (denken)",
+      "answer": "an + Akkusativ → an meine Familie",
+      "audio": "Ich denke an meine Familie.",
+      "contextDe": "Im Ausland denke ich oft an meine Familie.",
+      "contextPl": "Za granicą często myślę o rodzinie.",
+      "accepted": [
+        "an meine familie",
+        "an + akkusativ",
+        "an akkusativ"
+      ],
+      "tags": [
+        "relacje",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-05",
+      "deck": "government",
+      "topic": "edukacja",
+      "type": "cloze",
+      "pl": "Interesuję się językami.",
+      "de": "Ich interessiere mich für Sprachen.",
+      "promptDe": "Ich interessiere mich ___ Sprachen. (sich interessieren)",
+      "answer": "für + Akkusativ → für Sprachen",
+      "audio": "Ich interessiere mich für Sprachen.",
+      "contextDe": "Er interessiert sich besonders für Fremdsprachen.",
+      "contextPl": "On interesuje się szczególnie językami obcymi.",
+      "accepted": [
+        "für sprachen",
+        "für + akkusativ",
+        "für akkusativ"
+      ],
+      "tags": [
+        "edukacja",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-06",
+      "deck": "government",
+      "topic": "relacje",
+      "type": "cloze",
+      "pl": "Rozmawiamy o problemie.",
+      "de": "Wir sprechen über das Problem.",
+      "promptDe": "Wir sprechen ___ das Problem. (sprechen)",
+      "answer": "über + Akkusativ → über das Problem",
+      "audio": "Wir sprechen über das Problem.",
+      "contextDe": "Morgen sprechen wir über das neue Projekt.",
+      "contextPl": "Jutro porozmawiamy o nowym projekcie.",
+      "accepted": [
+        "über das problem",
+        "über + akkusativ",
+        "über akkusativ"
+      ],
+      "tags": [
+        "relacje",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-07",
+      "deck": "government",
+      "topic": "relacje",
+      "type": "cloze",
+      "pl": "Proszę cię o pomoc.",
+      "de": "Ich bitte dich um Hilfe.",
+      "promptDe": "Ich bitte dich ___ Hilfe. (bitten)",
+      "answer": "um + Akkusativ → um Hilfe",
+      "audio": "Ich bitte dich um Hilfe.",
+      "contextDe": "Darf ich Sie um einen Rat bitten?",
+      "contextPl": "Czy mogę prosić pana/panią o radę?",
+      "accepted": [
+        "um hilfe",
+        "um + akkusativ",
+        "um akkusativ"
+      ],
+      "tags": [
+        "relacje",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-08",
+      "deck": "government",
+      "topic": "praca",
+      "type": "cloze",
+      "pl": "Zależy to od pogody.",
+      "de": "Das hängt vom Wetter ab.",
+      "promptDe": "Das hängt ___ Wetter ab. (abhängen)",
+      "answer": "von + Dativ → vom Wetter",
+      "audio": "Das hängt vom Wetter ab.",
+      "contextDe": "Der Termin hängt von der Entscheidung ab.",
+      "contextPl": "Termin zależy od decyzji.",
+      "accepted": [
+        "vom wetter",
+        "von dem wetter",
+        "von + dativ",
+        "von dativ"
+      ],
+      "tags": [
+        "praca",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-09",
+      "deck": "government",
+      "topic": "zdrowie",
+      "type": "cloze",
+      "pl": "Cierpi na bóle pleców.",
+      "de": "Er leidet unter Rückenschmerzen.",
+      "promptDe": "Er leidet ___ Rückenschmerzen. (leiden)",
+      "answer": "unter + Dativ → unter Rückenschmerzen",
+      "audio": "Er leidet unter Rückenschmerzen.",
+      "contextDe": "Viele Menschen leiden unter Stress.",
+      "contextPl": "Wiele osób cierpi z powodu stresu.",
+      "accepted": [
+        "unter rückenschmerzen",
+        "unter + dativ",
+        "unter dativ"
+      ],
+      "tags": [
+        "zdrowie",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-10",
+      "deck": "government",
+      "topic": "praca",
+      "type": "cloze",
+      "pl": "Gratuluję ci sukcesu.",
+      "de": "Ich gratuliere dir zum Erfolg.",
+      "promptDe": "Ich gratuliere dir ___ Erfolg. (gratulieren)",
+      "answer": "zu + Dativ → zum Erfolg",
+      "audio": "Ich gratuliere dir zum Erfolg.",
+      "contextDe": "Wir gratulieren Ihnen zur Beförderung.",
+      "contextPl": "Gratulujemy panu/pani awansu.",
+      "accepted": [
+        "zum erfolg",
+        "zu dem erfolg",
+        "zu + dativ",
+        "zu dativ"
+      ],
+      "tags": [
+        "praca",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-11",
+      "deck": "government",
+      "topic": "relacje",
+      "type": "cloze",
+      "pl": "Dziękuję ci za pomoc.",
+      "de": "Ich danke dir für deine Hilfe.",
+      "promptDe": "Ich danke dir ___ deine Hilfe. (danken)",
+      "answer": "für + Akkusativ → für deine Hilfe",
+      "audio": "Ich danke dir für deine Hilfe.",
+      "contextDe": "Vielen Dank für Ihre Unterstützung.",
+      "contextPl": "Dziękuję bardzo za wsparcie.",
+      "accepted": [
+        "für deine hilfe",
+        "für + akkusativ",
+        "für akkusativ"
+      ],
+      "tags": [
+        "relacje",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-12",
+      "deck": "government",
+      "topic": "praca",
+      "type": "cloze",
+      "pl": "Zajmuję się reklamacją.",
+      "de": "Ich kümmere mich um die Reklamation.",
+      "promptDe": "Ich kümmere mich ___ die Reklamation. (sich kümmern)",
+      "answer": "um + Akkusativ → um die Reklamation",
+      "audio": "Ich kümmere mich um die Reklamation.",
+      "contextDe": "Wer kümmert sich um die Kundinnen und Kunden?",
+      "contextPl": "Kto zajmuje się klientami?",
+      "accepted": [
+        "um die reklamation",
+        "um + akkusativ",
+        "um akkusativ"
+      ],
+      "tags": [
+        "praca",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-13",
+      "deck": "government",
+      "topic": "relacje",
+      "type": "cloze",
+      "pl": "Cieszę się z twojej wizyty.",
+      "de": "Ich freue mich über deinen Besuch.",
+      "promptDe": "Ich freue mich ___ deinen Besuch. (sich freuen)",
+      "answer": "über + Akkusativ → über deinen Besuch",
+      "audio": "Ich freue mich über deinen Besuch.",
+      "contextDe": "Sie freut sich über das Geschenk.",
+      "contextPl": "Ona cieszy się z prezentu.",
+      "accepted": [
+        "über deinen besuch",
+        "über + akkusativ",
+        "über akkusativ"
+      ],
+      "tags": [
+        "relacje",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-14",
+      "deck": "government",
+      "topic": "podróż",
+      "type": "cloze",
+      "pl": "Cieszę się na urlop.",
+      "de": "Ich freue mich auf den Urlaub.",
+      "promptDe": "Ich freue mich ___ den Urlaub. (sich freuen)",
+      "answer": "auf + Akkusativ → auf den Urlaub",
+      "audio": "Ich freue mich auf den Urlaub.",
+      "contextDe": "Wir freuen uns schon auf die Reise.",
+      "contextPl": "Już cieszymy się na podróż.",
+      "accepted": [
+        "auf den urlaub",
+        "auf + akkusativ",
+        "auf akkusativ"
+      ],
+      "tags": [
+        "podróż",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-15",
+      "deck": "government",
+      "topic": "praca",
+      "type": "cloze",
+      "pl": "Składa się z trzech części.",
+      "de": "Es besteht aus drei Teilen.",
+      "promptDe": "Es besteht ___ drei Teilen. (bestehen)",
+      "answer": "aus + Dativ → aus drei Teilen",
+      "audio": "Es besteht aus drei Teilen.",
+      "contextDe": "Das Team besteht aus fünf Personen.",
+      "contextPl": "Zespół składa się z pięciu osób.",
+      "accepted": [
+        "aus drei teilen",
+        "aus + dativ",
+        "aus dativ"
+      ],
+      "tags": [
+        "praca",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-16",
+      "deck": "government",
+      "topic": "edukacja",
+      "type": "cloze",
+      "pl": "Przygotowuję się do egzaminu.",
+      "de": "Ich bereite mich auf die Prüfung vor.",
+      "promptDe": "Ich bereite mich ___ die Prüfung vor. (sich vorbereiten)",
+      "answer": "auf + Akkusativ → auf die Prüfung",
+      "audio": "Ich bereite mich auf die Prüfung vor.",
+      "contextDe": "Sie bereitet sich gründlich auf die Prüfung vor.",
+      "contextPl": "Ona dokładnie przygotowuje się do egzaminu.",
+      "accepted": [
+        "auf die prüfung",
+        "auf + akkusativ",
+        "auf akkusativ"
+      ],
+      "tags": [
+        "edukacja",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-17",
+      "deck": "government",
+      "topic": "praca",
+      "type": "cloze",
+      "pl": "Decydujemy o nowym terminie.",
+      "de": "Wir entscheiden über den neuen Termin.",
+      "promptDe": "Wir entscheiden ___ den neuen Termin. (entscheiden)",
+      "answer": "über + Akkusativ → über den neuen Termin",
+      "audio": "Wir entscheiden über den neuen Termin.",
+      "contextDe": "Der Ausschuss entscheidet über den Antrag.",
+      "contextPl": "Komisja decyduje o wniosku.",
+      "accepted": [
+        "über den neuen termin",
+        "über + akkusativ",
+        "über akkusativ"
+      ],
+      "tags": [
+        "praca",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-18",
+      "deck": "government",
+      "topic": "media",
+      "type": "cloze",
+      "pl": "Informuję pana/panią o zmianie.",
+      "de": "Ich informiere Sie über die Änderung.",
+      "promptDe": "Ich informiere Sie ___ die Änderung. (informieren)",
+      "answer": "über + Akkusativ → über die Änderung",
+      "audio": "Ich informiere Sie über die Änderung.",
+      "contextDe": "Bitte informieren Sie uns über Probleme.",
+      "contextPl": "Proszę poinformować nas o problemach.",
+      "accepted": [
+        "über die änderung",
+        "über + akkusativ",
+        "über akkusativ"
+      ],
+      "tags": [
+        "media",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-19",
+      "deck": "government",
+      "topic": "praca",
+      "type": "cloze",
+      "pl": "Należy to do moich obowiązków.",
+      "de": "Das gehört zu meinen Aufgaben.",
+      "promptDe": "Das gehört ___ meinen Aufgaben. (gehören)",
+      "answer": "zu + Dativ → zu meinen Aufgaben",
+      "audio": "Das gehört zu meinen Aufgaben.",
+      "contextDe": "Kundenkontakt gehört zu dieser Stelle.",
+      "contextPl": "Kontakt z klientem należy do tego stanowiska.",
+      "accepted": [
+        "zu meinen aufgaben",
+        "zu + dativ",
+        "zu dativ"
+      ],
+      "tags": [
+        "praca",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "gov-20",
+      "deck": "government",
+      "topic": "środowisko",
+      "type": "cloze",
+      "pl": "Chronimy dzieci przed hałasem.",
+      "de": "Wir schützen die Kinder vor dem Lärm.",
+      "promptDe": "Wir schützen die Kinder ___ dem Lärm. (schützen)",
+      "answer": "vor + Dativ → vor dem Lärm",
+      "audio": "Wir schützen die Kinder vor dem Lärm.",
+      "contextDe": "Diese Creme schützt die Haut vor der Sonne.",
+      "contextPl": "Ten krem chroni skórę przed słońcem.",
+      "accepted": [
+        "vor dem lärm",
+        "vor + dativ",
+        "vor dativ"
+      ],
+      "tags": [
+        "środowisko",
+        "government",
+        "cloze"
+      ]
+    },
+    {
+      "id": "sent-01",
+      "deck": "sentences",
+      "topic": "mieszkanie",
+      "type": "sentence",
+      "pl": "Szukam mieszkania, które znajduje się blisko centrum.",
+      "de": "Ich suche eine Wohnung, die in der Nähe des Zentrums liegt.",
+      "answer": "Ich suche eine Wohnung, die in der Nähe des Zentrums liegt.",
+      "audio": "Ich suche eine Wohnung, die in der Nähe des Zentrums liegt.",
+      "contextDe": "Die Lage ist mir besonders wichtig.",
+      "contextPl": "Położenie jest dla mnie szczególnie ważne.",
+      "accepted": [
+        "ich suche eine wohnung die in der nähe des zentrums liegt"
+      ],
+      "tags": [
+        "mieszkanie",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-02",
+      "deck": "sentences",
+      "topic": "praca",
+      "type": "sentence",
+      "pl": "Mimo że nie mam dużego doświadczenia, szybko się uczę.",
+      "de": "Obwohl ich nicht viel Erfahrung habe, lerne ich schnell.",
+      "answer": "Obwohl ich nicht viel Erfahrung habe, lerne ich schnell.",
+      "audio": "Obwohl ich nicht viel Erfahrung habe, lerne ich schnell.",
+      "contextDe": "Das sage ich im Vorstellungsgespräch.",
+      "contextPl": "Mówię to podczas rozmowy kwalifikacyjnej.",
+      "accepted": [
+        "obwohl ich nicht viel erfahrung habe lerne ich schnell"
+      ],
+      "tags": [
+        "praca",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-03",
+      "deck": "sentences",
+      "topic": "podróż",
+      "type": "sentence",
+      "pl": "Gdybym miał więcej czasu, częściej bym podróżował.",
+      "de": "Wenn ich mehr Zeit hätte, würde ich öfter reisen.",
+      "answer": "Wenn ich mehr Zeit hätte, würde ich öfter reisen.",
+      "audio": "Wenn ich mehr Zeit hätte, würde ich öfter reisen.",
+      "contextDe": "Im Moment arbeite ich sehr viel.",
+      "contextPl": "Obecnie bardzo dużo pracuję.",
+      "accepted": [
+        "wenn ich mehr zeit hätte würde ich öfter reisen"
+      ],
+      "tags": [
+        "podróż",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-04",
+      "deck": "sentences",
+      "topic": "zdrowie",
+      "type": "sentence",
+      "pl": "Lekarz poradził mi, żebym więcej się ruszał.",
+      "de": "Der Arzt hat mir geraten, mich mehr zu bewegen.",
+      "answer": "Der Arzt hat mir geraten, mich mehr zu bewegen.",
+      "audio": "Der Arzt hat mir geraten, mich mehr zu bewegen.",
+      "contextDe": "Seitdem gehe ich jeden Tag spazieren.",
+      "contextPl": "Od tego czasu codziennie chodzę na spacer.",
+      "accepted": [
+        "der arzt hat mir geraten mich mehr zu bewegen"
+      ],
+      "tags": [
+        "zdrowie",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-05",
+      "deck": "sentences",
+      "topic": "praca",
+      "type": "sentence",
+      "pl": "Zanim podejmę decyzję, chciałbym poznać wszystkie szczegóły.",
+      "de": "Bevor ich eine Entscheidung treffe, möchte ich alle Einzelheiten kennen.",
+      "answer": "Bevor ich eine Entscheidung treffe, möchte ich alle Einzelheiten kennen.",
+      "audio": "Bevor ich eine Entscheidung treffe, möchte ich alle Einzelheiten kennen.",
+      "contextDe": "Bitte schicken Sie mir die Unterlagen.",
+      "contextPl": "Proszę przesłać mi dokumenty.",
+      "accepted": [
+        "bevor ich eine entscheidung treffe möchte ich alle einzelheiten kennen"
+      ],
+      "tags": [
+        "praca",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-06",
+      "deck": "sentences",
+      "topic": "edukacja",
+      "type": "sentence",
+      "pl": "Uczę się niemieckiego, aby móc pracować w Niemczech.",
+      "de": "Ich lerne Deutsch, um in Deutschland arbeiten zu können.",
+      "answer": "Ich lerne Deutsch, um in Deutschland arbeiten zu können.",
+      "audio": "Ich lerne Deutsch, um in Deutschland arbeiten zu können.",
+      "contextDe": "Mein Ziel ist das Niveau B2.",
+      "contextPl": "Moim celem jest poziom B2.",
+      "accepted": [
+        "ich lerne deutsch um in deutschland arbeiten zu können"
+      ],
+      "tags": [
+        "edukacja",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-07",
+      "deck": "sentences",
+      "topic": "media",
+      "type": "sentence",
+      "pl": "Czy możesz mi powiedzieć, kiedy zaczyna się spotkanie?",
+      "de": "Kannst du mir sagen, wann die Besprechung beginnt?",
+      "answer": "Kannst du mir sagen, wann die Besprechung beginnt?",
+      "audio": "Kannst du mir sagen, wann die Besprechung beginnt?",
+      "contextDe": "Ich habe die Einladung nicht gefunden.",
+      "contextPl": "Nie znalazłem zaproszenia.",
+      "accepted": [
+        "kannst du mir sagen wann die besprechung beginnt"
+      ],
+      "tags": [
+        "media",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-08",
+      "deck": "sentences",
+      "topic": "zakupy",
+      "type": "sentence",
+      "pl": "Produkt można zwrócić, jeśli ma się paragon.",
+      "de": "Man kann das Produkt zurückgeben, wenn man den Kassenbon hat.",
+      "answer": "Man kann das Produkt zurückgeben, wenn man den Kassenbon hat.",
+      "audio": "Man kann das Produkt zurückgeben, wenn man den Kassenbon hat.",
+      "contextDe": "Die Rückgabefrist beträgt vierzehn Tage.",
+      "contextPl": "Termin zwrotu wynosi czternaście dni.",
+      "accepted": [
+        "man kann das produkt zurückgeben wenn man den kassenbon hat"
+      ],
+      "tags": [
+        "zakupy",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-09",
+      "deck": "sentences",
+      "topic": "urząd",
+      "type": "sentence",
+      "pl": "Wniosek musi zostać złożony do końca miesiąca.",
+      "de": "Der Antrag muss bis zum Ende des Monats eingereicht werden.",
+      "answer": "Der Antrag muss bis zum Ende des Monats eingereicht werden.",
+      "audio": "Der Antrag muss bis zum Ende des Monats eingereicht werden.",
+      "contextDe": "Danach kann er nicht mehr bearbeitet werden.",
+      "contextPl": "Później nie będzie już mógł zostać rozpatrzony.",
+      "accepted": [
+        "der antrag muss bis zum ende des monats eingereicht werden"
+      ],
+      "tags": [
+        "urząd",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-10",
+      "deck": "sentences",
+      "topic": "relacje",
+      "type": "sentence",
+      "pl": "Nie wiem, czy będę mógł przyjść na twoje przyjęcie.",
+      "de": "Ich weiß nicht, ob ich zu deiner Feier kommen kann.",
+      "answer": "Ich weiß nicht, ob ich zu deiner Feier kommen kann.",
+      "audio": "Ich weiß nicht, ob ich zu deiner Feier kommen kann.",
+      "contextDe": "Ich gebe dir morgen Bescheid.",
+      "contextPl": "Dam ci jutro znać.",
+      "accepted": [
+        "ich weiß nicht ob ich zu deiner feier kommen kann"
+      ],
+      "tags": [
+        "relacje",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-11",
+      "deck": "sentences",
+      "topic": "podróż",
+      "type": "sentence",
+      "pl": "Pociąg odjechał, zanim dotarliśmy na dworzec.",
+      "de": "Der Zug war abgefahren, bevor wir den Bahnhof erreichten.",
+      "answer": "Der Zug war abgefahren, bevor wir den Bahnhof erreichten.",
+      "audio": "Der Zug war abgefahren, bevor wir den Bahnhof erreichten.",
+      "contextDe": "Deshalb mussten wir eine Stunde warten.",
+      "contextPl": "Dlatego musieliśmy czekać godzinę.",
+      "accepted": [
+        "der zug war abgefahren bevor wir den bahnhof erreichten"
+      ],
+      "tags": [
+        "podróż",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-12",
+      "deck": "sentences",
+      "topic": "środowisko",
+      "type": "sentence",
+      "pl": "Im mniej plastiku używamy, tym lepiej dla środowiska.",
+      "de": "Je weniger Plastik wir verwenden, desto besser ist es für die Umwelt.",
+      "answer": "Je weniger Plastik wir verwenden, desto besser ist es für die Umwelt.",
+      "audio": "Je weniger Plastik wir verwenden, desto besser ist es für die Umwelt.",
+      "contextDe": "Kleine Veränderungen können viel bewirken.",
+      "contextPl": "Małe zmiany mogą wiele zdziałać.",
+      "accepted": [
+        "je weniger plastik wir verwenden desto besser ist es für die umwelt"
+      ],
+      "tags": [
+        "środowisko",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-13",
+      "deck": "sentences",
+      "topic": "finanse",
+      "type": "sentence",
+      "pl": "Nie mogłem zapłacić rachunku, ponieważ karta nie działała.",
+      "de": "Ich konnte die Rechnung nicht bezahlen, weil die Karte nicht funktionierte.",
+      "answer": "Ich konnte die Rechnung nicht bezahlen, weil die Karte nicht funktionierte.",
+      "audio": "Ich konnte die Rechnung nicht bezahlen, weil die Karte nicht funktionierte.",
+      "contextDe": "Später habe ich eine Überweisung gemacht.",
+      "contextPl": "Później zrobiłem przelew.",
+      "accepted": [
+        "ich konnte die rechnung nicht bezahlen weil die karte nicht funktionierte"
+      ],
+      "tags": [
+        "finanse",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-14",
+      "deck": "sentences",
+      "topic": "praca",
+      "type": "sentence",
+      "pl": "Po tym, jak skończyliśmy projekt, świętowaliśmy sukces.",
+      "de": "Nachdem wir das Projekt abgeschlossen hatten, feierten wir den Erfolg.",
+      "answer": "Nachdem wir das Projekt abgeschlossen hatten, feierten wir den Erfolg.",
+      "audio": "Nachdem wir das Projekt abgeschlossen hatten, feierten wir den Erfolg.",
+      "contextDe": "Das ganze Team war dabei.",
+      "contextPl": "Był przy tym cały zespół.",
+      "accepted": [
+        "nachdem wir das projekt abgeschlossen hatten feierten wir den erfolg"
+      ],
+      "tags": [
+        "praca",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-15",
+      "deck": "sentences",
+      "topic": "mieszkanie",
+      "type": "sentence",
+      "pl": "Właściciel powiedział, że ogrzewanie zostanie naprawione jutro.",
+      "de": "Der Vermieter sagte, dass die Heizung morgen repariert wird.",
+      "answer": "Der Vermieter sagte, dass die Heizung morgen repariert wird.",
+      "audio": "Der Vermieter sagte, dass die Heizung morgen repariert wird.",
+      "contextDe": "In der Wohnung ist es sehr kalt.",
+      "contextPl": "W mieszkaniu jest bardzo zimno.",
+      "accepted": [
+        "der vermieter sagte dass die heizung morgen repariert wird"
+      ],
+      "tags": [
+        "mieszkanie",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-16",
+      "deck": "sentences",
+      "topic": "edukacja",
+      "type": "sentence",
+      "pl": "Im więcej ćwiczę, tym pewniej mówię po niemiecku.",
+      "de": "Je mehr ich übe, desto sicherer spreche ich Deutsch.",
+      "answer": "Je mehr ich übe, desto sicherer spreche ich Deutsch.",
+      "audio": "Je mehr ich übe, desto sicherer spreche ich Deutsch.",
+      "contextDe": "Kurze tägliche Übungen helfen mir besonders.",
+      "contextPl": "Szczególnie pomagają mi krótkie codzienne ćwiczenia.",
+      "accepted": [
+        "je mehr ich übe desto sicherer spreche ich deutsch"
+      ],
+      "tags": [
+        "edukacja",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-17",
+      "deck": "sentences",
+      "topic": "zdrowie",
+      "type": "sentence",
+      "pl": "Powinieneś zostać w domu, dopóki nie poczujesz się lepiej.",
+      "de": "Du solltest zu Hause bleiben, bis du dich besser fühlst.",
+      "answer": "Du solltest zu Hause bleiben, bis du dich besser fühlst.",
+      "audio": "Du solltest zu Hause bleiben, bis du dich besser fühlst.",
+      "contextDe": "Ruh dich aus und trink genug Wasser.",
+      "contextPl": "Odpocznij i pij wystarczająco dużo wody.",
+      "accepted": [
+        "du solltest zu hause bleiben bis du dich besser fühlst"
+      ],
+      "tags": [
+        "zdrowie",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-18",
+      "deck": "sentences",
+      "topic": "urząd",
+      "type": "sentence",
+      "pl": "Dokumenty, które pan przyniósł, nie są kompletne.",
+      "de": "Die Unterlagen, die Sie mitgebracht haben, sind nicht vollständig.",
+      "answer": "Die Unterlagen, die Sie mitgebracht haben, sind nicht vollständig.",
+      "audio": "Die Unterlagen, die Sie mitgebracht haben, sind nicht vollständig.",
+      "contextDe": "Es fehlt noch eine Bescheinigung.",
+      "contextPl": "Brakuje jeszcze jednego zaświadczenia.",
+      "accepted": [
+        "die unterlagen die sie mitgebracht haben sind nicht vollständig"
+      ],
+      "tags": [
+        "urząd",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-19",
+      "deck": "sentences",
+      "topic": "relacje",
+      "type": "sentence",
+      "pl": "Gdybym był na twoim miejscu, porozmawiałbym z nim spokojnie.",
+      "de": "Wenn ich an deiner Stelle wäre, würde ich ruhig mit ihm sprechen.",
+      "answer": "Wenn ich an deiner Stelle wäre, würde ich ruhig mit ihm sprechen.",
+      "audio": "Wenn ich an deiner Stelle wäre, würde ich ruhig mit ihm sprechen.",
+      "contextDe": "Vielleicht findet ihr gemeinsam eine Lösung.",
+      "contextPl": "Może wspólnie znajdziecie rozwiązanie.",
+      "accepted": [
+        "wenn ich an deiner stelle wäre würde ich ruhig mit ihm sprechen"
+      ],
+      "tags": [
+        "relacje",
+        "sentences",
+        "sentence"
+      ]
+    },
+    {
+      "id": "sent-20",
+      "deck": "sentences",
+      "topic": "media",
+      "type": "sentence",
+      "pl": "Chociaż wiadomość była krótka, zawierała wszystkie ważne informacje.",
+      "de": "Obwohl die Nachricht kurz war, enthielt sie alle wichtigen Informationen.",
+      "answer": "Obwohl die Nachricht kurz war, enthielt sie alle wichtigen Informationen.",
+      "audio": "Obwohl die Nachricht kurz war, enthielt sie alle wichtigen Informationen.",
+      "contextDe": "Ich konnte sofort reagieren.",
+      "contextPl": "Mogłem od razu zareagować.",
+      "accepted": [
+        "obwohl die nachricht kurz war enthielt sie alle wichtigen informationen"
+      ],
+      "tags": [
+        "media",
+        "sentences",
+        "sentence"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "../schemas/feature-manifest.schema.json",
+  "namespace": "goethe://feature/",
+  "version": "4.1.0",
+  "packages": [
+    {
+      "id": "dashboard",
+      "uri": "goethe://feature/dashboard/v1",
+      "version": "1.1.0",
+      "enabled": true,
+      "capabilities": [
+        "day-plan",
+        "preset-selector",
+        "time-estimation"
+      ],
+      "manifest": "../features/dashboard/feature.json"
+    },
+    {
+      "id": "modes",
+      "uri": "goethe://feature/modes/v1",
+      "version": "1.1.0",
+      "enabled": true,
+      "capabilities": [
+        "flashcard",
+        "quiz",
+        "writing",
+        "context-review",
+        "interleaving"
+      ],
+      "manifest": "../features/modes/feature.json"
+    },
+    {
+      "id": "audio",
+      "uri": "goethe://feature/audio/v1",
+      "version": "1.1.0",
+      "enabled": true,
+      "capabilities": [
+        "browser-tts",
+        "silent-profile",
+        "pronunciation-profile"
+      ],
+      "manifest": "../features/audio/feature.json"
+    },
+    {
+      "id": "analytics",
+      "uri": "goethe://feature/analytics/v1",
+      "version": "1.1.0",
+      "enabled": true,
+      "capabilities": [
+        "local-events",
+        "user-dashboard",
+        "session-summary",
+        "streak"
+      ],
+      "manifest": "../features/analytics/feature.json"
+    },
+    {
+      "id": "topics",
+      "uri": "goethe://feature/topics/v1",
+      "version": "1.1.0",
+      "enabled": true,
+      "capabilities": [
+        "topic-filter",
+        "thematic-profile"
+      ],
+      "manifest": "../features/topics/feature.json"
+    },
+    {
+      "id": "onboarding",
+      "uri": "goethe://feature/onboarding/v1",
+      "version": "1.1.0",
+      "enabled": true,
+      "capabilities": [
+        "method-tutorial",
+        "preset-explanations"
+      ],
+      "manifest": "../features/onboarding/feature.json"
+    },
+    {
+      "id": "experiments",
+      "uri": "goethe://feature/experiments/v1",
+      "version": "1.1.0",
+      "enabled": true,
+      "capabilities": [
+        "explicit-opt-in",
+        "deterministic-assignment",
+        "local-results"
+      ],
+      "manifest": "../features/experiments/feature.json"
+    },
+    {
+      "id": "recovery",
+      "uri": "goethe://feature/recovery/v1",
+      "version": "1.1.0",
+      "enabled": true,
+      "capabilities": [
+        "local-backup",
+        "encrypted-vault",
+        "passkeys",
+        "device-risk-hints"
+      ],
+      "manifest": "../features/recovery/feature.json"
+    }
+  ]
+}

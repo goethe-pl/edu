@@ -1,0 +1,36 @@
+{
+  "simulation1": {
+    "name": "SM-2: pięć ocen Dobre",
+    "intervalDays": [
+      1,
+      3,
+      7,
+      21,
+      60
+    ],
+    "ok": true
+  },
+  "simulation2": {
+    "name": "Znowu i ponowienie w tej samej sesji",
+    "sameSessionReturn": true,
+    "nextGoodDays": 1,
+    "ok": true
+  },
+  "simulation3": {
+    "name": "Mieszana B1: interleaving",
+    "cards": 18,
+    "deckOrder": [
+      "nouns",
+      "government",
+      "sentences",
+      "nouns",
+      "government",
+      "sentences",
+      "nouns",
+      "government",
+      "sentences"
+    ],
+    "activeFormats": 4,
+    "ok": true
+  }
+}

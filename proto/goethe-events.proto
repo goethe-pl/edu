@@ -1,0 +1,62 @@
+syntax = "proto3";
+package goethe.v1;
+
+option php_namespace = "Goethe\\Contracts\\V1";
+option php_metadata_namespace = "Goethe\\Contracts\\V1\\Metadata";
+
+message EventEnvelope {
+  string id = 1;
+  string uri = 2;
+  string schema_uri = 3;
+  string occurred_at = 4;
+  string local_day = 5;
+  string client_id = 6;
+  oneof payload {
+    CardGraded card_graded = 20;
+    SessionStarted session_started = 21;
+    SessionFinished session_finished = 22;
+    SettingsChanged settings_changed = 23;
+    RecoveryStatusChanged recovery_status_changed = 24;
+  }
+}
+
+message CardGraded {
+  string session_id = 1;
+  string card_id = 2;
+  string deck = 3;
+  string topic = 4;
+  string format = 5;
+  string direction = 6;
+  uint32 grade = 7;
+  double similarity = 8;
+  uint32 duration_seconds = 9;
+  bool had_answer = 10;
+}
+
+message SessionStarted {
+  string session_id = 1;
+  string profile_id = 2;
+  uint32 planned_cards = 3;
+  uint32 target_minutes = 4;
+  string interleaving_style = 5;
+}
+
+message SessionFinished {
+  string session_id = 1;
+  string profile_id = 2;
+  uint32 cards = 3;
+  uint32 unique_cards = 4;
+  double accuracy = 5;
+  double average_grade = 6;
+  uint32 duration_seconds = 7;
+}
+
+message SettingsChanged {
+  map<string, string> values = 1;
+}
+
+message RecoveryStatusChanged {
+  string status = 1;
+  uint64 server_revision = 2;
+  string last_sync_at = 3;
+}

@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "rpId": "localhost",
+  "credentialCount": 1,
+  "profileHintRestored": true,
+  "progressCardsRestored": 1,
+  "checks": [
+    "virtual CTAP2 authenticator",
+    "resident passkey registration",
+    "vault sync with state v5",
+    "fresh device bootstrap",
+    "passkey authentication",
+    "device attachment",
+    "remote state restore",
+    "no console errors"
+  ]
+}

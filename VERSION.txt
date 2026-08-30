@@ -1,0 +1,4 @@
+4.1.0
+state-schema: 5
+release-date: 2026-08-29
+canonical-origin: https://goethe.pl

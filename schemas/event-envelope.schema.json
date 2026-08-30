@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "goethe://schema/event-envelope/v1",
+  "type": "object",
+  "required": ["id", "uri", "schemaUri", "at", "day", "payload"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "minLength": 8},
+    "uri": {"type": "string", "pattern": "^goethe://event/.+/v[0-9]+$"},
+    "schemaUri": {"const": "goethe://schema/event-envelope/v1"},
+    "at": {"type": "string", "format": "date-time"},
+    "day": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "payload": {"type": "object"}
+  }
+}

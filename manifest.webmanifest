@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "Goethe — niemiecki B1",
+  "short_name": "Goethe B1",
+  "description": "Bezpłatny trenażer niemieckiego B1 z aktywną pamięcią, SM-2, quizem, pisaniem i TTS.",
+  "lang": "pl",
+  "start_url": "./#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f2e9",
+  "theme_color": "#2f6f51",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Plan dnia", "short_name": "Plan", "url": "./#dashboard", "icons": [{"src": "./icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Moje statystyki", "short_name": "Wyniki", "url": "./#analytics", "icons": [{"src": "./icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

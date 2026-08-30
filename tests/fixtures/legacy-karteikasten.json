@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "theme": "light",
+  "newPerDay": 5,
+  "cards": {
+    "noun-01": {"n": 3, "ef": 2.35, "ivl": 7, "due": 1788000000000, "lapses": 1}
+  }
+}

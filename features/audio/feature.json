@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/feature-package.schema.json",
+  "id": "audio",
+  "uri": "goethe://feature/audio/v1",
+  "version": "1.1.0",
+  "entry": "./index.js",
+  "enabledByDefault": true,
+  "dependsOn": [
+    "modes"
+  ],
+  "provides": [
+    "goethe://capability/browser-tts/v1"
+  ],
+  "consumes": [
+    "goethe://capability/learning-modes/v1"
+  ],
+  "commands": [
+    "goethe://command/audio/play/v1",
+    "goethe://command/settings/change/v1"
+  ],
+  "events": [
+    "goethe://event/audio/played/v1"
+  ]
+}

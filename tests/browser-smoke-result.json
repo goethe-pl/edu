@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "url": "http://localhost:45331/",
+  "browserExecutable": "/usr/bin/google-chrome",
+  "flows": [
+    {
+      "viewport": "desktop-1280x900",
+      "checks": [
+        "bootstrap",
+        "7 profiles",
+        "one-card active-recall session",
+        "summary",
+        "analytics CSV/JSON privacy export",
+        "TTS settings",
+        "dark theme",
+        "state v5 persistence",
+        "reload",
+        "no horizontal overflow",
+        "no console errors"
+      ]
+    },
+    {
+      "viewport": "mobile-390x844",
+      "checks": [
+        "bootstrap",
+        "profile selector",
+        "start control",
+        "no horizontal overflow",
+        "no console errors"
+      ]
+    },
+    {
+      "viewport": "pwa-offline-1024x768",
+      "checks": [
+        "service worker install",
+        "controlled reload",
+        "offline navigation",
+        "offline app bootstrap",
+        "offline status",
+        "no console errors"
+      ]
+    }
+  ]
+}

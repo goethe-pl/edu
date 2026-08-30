@@ -1,0 +1,303 @@
+{
+  "$schema": "../schemas/uri-catalog.schema.json",
+  "version": "1.0.0",
+  "namespace": "goethe://",
+  "entries": [
+    {
+      "uri": "goethe://capability/anonymous-recovery/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://capability/browser-tts/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://capability/day-plan/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://capability/learning-modes/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://capability/local-analytics/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://capability/local-experiments/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://capability/method-onboarding/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://capability/session-profile-selector/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://capability/session-runner/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://capability/session-summary/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://capability/topic-filter/v1",
+      "kind": "capability"
+    },
+    {
+      "uri": "goethe://command/analytics/reset/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/audio/play/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/card/grade/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/card/reveal/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/device/revoke/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/device/signals/update/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/experiment/opt/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/identity/bootstrap/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/onboarding/complete/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/passkey/auth/finish/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/passkey/auth/options/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/passkey/register/finish/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/passkey/register/options/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/profile/delete/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/profile/select/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/recovery/status/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/session/abandon/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/session/finish/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/session/start/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/session/update/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/settings/change/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://command/vault/save/v1",
+      "kind": "command"
+    },
+    {
+      "uri": "goethe://device/id/v1",
+      "kind": "device"
+    },
+    {
+      "uri": "goethe://device/secret/v1",
+      "kind": "device"
+    },
+    {
+      "uri": "goethe://event/analytics/reset/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/audio/played/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/card/graded/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/card/revealed/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/experiment/choice/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/onboarding/completed/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/profile/selected/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/recovery/status/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/session/abandoned/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/session/finished/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/session/started/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/session/updated/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/settings/changed/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://event/state/replaced/v1",
+      "kind": "event"
+    },
+    {
+      "uri": "goethe://feature/analytics/v1",
+      "kind": "feature"
+    },
+    {
+      "uri": "goethe://feature/audio/v1",
+      "kind": "feature"
+    },
+    {
+      "uri": "goethe://feature/dashboard/v1",
+      "kind": "feature"
+    },
+    {
+      "uri": "goethe://feature/experiments/v1",
+      "kind": "feature"
+    },
+    {
+      "uri": "goethe://feature/modes/v1",
+      "kind": "feature"
+    },
+    {
+      "uri": "goethe://feature/onboarding/v1",
+      "kind": "feature"
+    },
+    {
+      "uri": "goethe://feature/recovery/v1",
+      "kind": "feature"
+    },
+    {
+      "uri": "goethe://feature/topics/v1",
+      "kind": "feature"
+    },
+    {
+      "uri": "goethe://profile/session/active-recall/v1",
+      "kind": "profile"
+    },
+    {
+      "uri": "goethe://profile/session/mixed-b1/v1",
+      "kind": "profile"
+    },
+    {
+      "uri": "goethe://profile/session/office-silent/v1",
+      "kind": "profile"
+    },
+    {
+      "uri": "goethe://profile/session/pronunciation/v1",
+      "kind": "profile"
+    },
+    {
+      "uri": "goethe://profile/session/receptive/v1",
+      "kind": "profile"
+    },
+    {
+      "uri": "goethe://profile/session/standard-sm2/v1",
+      "kind": "profile"
+    },
+    {
+      "uri": "goethe://profile/session/thematic/v1",
+      "kind": "profile"
+    },
+    {
+      "uri": "goethe://query/devices/list/v1",
+      "kind": "query"
+    },
+    {
+      "uri": "goethe://query/vault/load/v1",
+      "kind": "query"
+    },
+    {
+      "uri": "goethe://schema/card/v1",
+      "kind": "schema"
+    },
+    {
+      "uri": "goethe://schema/event-envelope/v1",
+      "kind": "schema"
+    },
+    {
+      "uri": "goethe://schema/feature-manifest/v1",
+      "kind": "schema"
+    },
+    {
+      "uri": "goethe://schema/feature-package/v1",
+      "kind": "schema"
+    },
+    {
+      "uri": "goethe://schema/session-profile/v1",
+      "kind": "schema"
+    },
+    {
+      "uri": "goethe://schema/state/v4",
+      "kind": "schema"
+    },
+    {
+      "uri": "goethe://schema/state/v5",
+      "kind": "schema"
+    },
+    {
+      "uri": "goethe://schema/uri-catalog/v1",
+      "kind": "schema"
+    }
+  ]
+}

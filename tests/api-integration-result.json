@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "checks": [
+    "anonymous bootstrap",
+    "cookie plus device-secret binding",
+    "CSRF rejection",
+    "state schema v5 save/load",
+    "encrypted vault roundtrip",
+    "revision conflict",
+    "second revision",
+    "device list",
+    "origin rejection",
+    "profile deletion"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "$schema": "../schemas/session-profiles.schema.json",
+  "version": "1.1.0",
+  "profiles": [
+    {
+      "id": "standard-sm2",
+      "uri": "goethe://profile/session/standard-sm2/v1",
+      "name": "Standard SM-2",
+      "shortName": "Standard",
+      "icon": "▤",
+      "description": "Klasyczna kartoteka: przypomnij sobie odpowiedź, odsłoń ją i oceń.",
+      "method": "Aktywne przypominanie i powtórki w odstępach",
+      "modeMix": {
+        "flashcard": 1,
+        "quiz": 0,
+        "writing": 0,
+        "context": 0
+      },
+      "ordering": "due-first",
+      "directions": {
+        "PL-DE": 0.8,
+        "DE-PL": 0.2
+      },
+      "hints": "normal",
+      "audio": "pronunciation",
+      "defaultMinutes": 10,
+      "defaultNewCards": 10,
+      "decks": [
+        "nouns",
+        "government",
+        "sentences"
+      ],
+      "interleavingStyle": "balanced",
+      "audioPolicy": "inherit"
+    },
+    {
+      "id": "receptive",
+      "uri": "goethe://profile/session/receptive/v1",
+      "name": "Rozumienie receptywne",
+      "shortName": "Rozumienie",
+      "icon": "◉",
+      "description": "Więcej rozpoznawania i kontekstu, mniej ręcznego wpisywania.",
+      "method": "Quiz i rozumienie znaczenia w kontekście",
+      "modeMix": {
+        "flashcard": 0.15,
+        "quiz": 0.65,
+        "writing": 0.05,
+        "context": 0.15
+      },
+      "ordering": "interleaved",
+      "directions": {
+        "PL-DE": 0.25,
+        "DE-PL": 0.75
+      },
+      "hints": "high",
+      "audio": "pronunciation",
+      "defaultMinutes": 8,
+      "defaultNewCards": 10,
+      "decks": [
+        "nouns",
+        "government",
+        "sentences"
+      ],
+      "interleavingStyle": "balanced",
+      "audioPolicy": "inherit"
+    },
+    {
+      "id": "active-recall",
+      "uri": "goethe://profile/session/active-recall/v1",
+      "name": "Aktywna pamięć",
+      "shortName": "Produkcja",
+      "icon": "✎",
+      "description": "Najpierw wpisujesz odpowiedź. Podpowiedzi są ograniczone do minimum.",
+      "method": "80% aktywnego odtwarzania, 20% quizu",
+      "modeMix": {
+        "flashcard": 0,
+        "quiz": 0.2,
+        "writing": 0.8,
+        "context": 0
+      },
+      "ordering": "interleaved",
+      "directions": {
+        "PL-DE": 0.7,
+        "DE-PL": 0.3
+      },
+      "hints": "minimal",
+      "audio": "off",
+      "defaultMinutes": 12,
+      "defaultNewCards": 5,
+      "decks": [
+        "nouns",
+        "government",
+        "sentences"
+      ],
+      "interleavingStyle": "balanced",
+      "audioPolicy": "inherit"
+    },
+    {
+      "id": "mixed-b1",
+      "uri": "goethe://profile/session/mixed-b1/v1",
+      "name": "Mieszana sesja B1",
+      "shortName": "Mieszana B1",
+      "icon": "⇄",
+      "description": "Przeplata talie, kierunki i formaty, aby ćwiczyć elastyczne użycie języka.",
+      "method": "Interleaving: rzeczowniki, rekcja i zdania na zmianę",
+      "modeMix": {
+        "flashcard": 0.3,
+        "quiz": 0.3,
+        "writing": 0.3,
+        "context": 0.1
+      },
+      "ordering": "interleaved",
+      "directions": {
+        "PL-DE": 0.6,
+        "DE-PL": 0.4
+      },
+      "hints": "normal",
+      "audio": "pronunciation",
+      "defaultMinutes": 12,
+      "defaultNewCards": 10,
+      "decks": [
+        "nouns",
+        "government",
+        "sentences"
+      ],
+      "interleavingStyle": "balanced",
+      "audioPolicy": "inherit"
+    },
+    {
+      "id": "office-silent",
+      "uri": "goethe://profile/session/office-silent/v1",
+      "name": "Biuro — cicho",
+      "shortName": "Cicho",
+      "icon": "◌",
+      "description": "Krótka sesja bez jakiegokolwiek dźwięku, dobra w pracy lub komunikacji.",
+      "method": "Codzienna, krótka praktyka bez audio",
+      "modeMix": {
+        "flashcard": 0.35,
+        "quiz": 0.4,
+        "writing": 0.2,
+        "context": 0.05
+      },
+      "ordering": "interleaved",
+      "directions": {
+        "PL-DE": 0.5,
+        "DE-PL": 0.5
+      },
+      "hints": "normal",
+      "audio": "off",
+      "defaultMinutes": 5,
+      "defaultNewCards": 5,
+      "decks": [
+        "nouns",
+        "government",
+        "sentences"
+      ],
+      "interleavingStyle": "balanced",
+      "audioPolicy": "force-off"
+    },
+    {
+      "id": "pronunciation",
+      "uri": "goethe://profile/session/pronunciation/v1",
+      "name": "Ćwiczenie wymowy",
+      "shortName": "Wymowa",
+      "icon": "◖))",
+      "description": "Odsłuchuj niemieckie zdania i powtarzaj je na głos po sprawdzeniu odpowiedzi.",
+      "method": "Tekst, słuchanie i produkcja głosowa",
+      "modeMix": {
+        "flashcard": 0.15,
+        "quiz": 0.1,
+        "writing": 0.35,
+        "context": 0.4
+      },
+      "ordering": "interleaved",
+      "directions": {
+        "PL-DE": 0.75,
+        "DE-PL": 0.25
+      },
+      "hints": "normal",
+      "audio": "full",
+      "defaultMinutes": 10,
+      "defaultNewCards": 5,
+      "decks": [
+        "sentences",
+        "government",
+        "nouns"
+      ],
+      "interleavingStyle": "balanced",
+      "audioPolicy": "force-full"
+    },
+    {
+      "id": "thematic",
+      "uri": "goethe://profile/session/thematic/v1",
+      "name": "Sesja tematyczna",
+      "shortName": "Tematyczna",
+      "icon": "#",
+      "description": "Ćwicz jeden wybrany temat i zobacz słownictwo w powiązanym kontekście.",
+      "method": "Grupowanie tematyczne i praktyczne konteksty",
+      "modeMix": {
+        "flashcard": 0.25,
+        "quiz": 0.25,
+        "writing": 0.25,
+        "context": 0.25
+      },
+      "ordering": "topic-block",
+      "directions": {
+        "PL-DE": 0.6,
+        "DE-PL": 0.4
+      },
+      "hints": "normal",
+      "audio": "pronunciation",
+      "defaultMinutes": 10,
+      "defaultNewCards": 10,
+      "decks": [
+        "nouns",
+        "government",
+        "sentences"
+      ],
+      "requiresTopic": true,
+      "interleavingStyle": "blocks",
+      "audioPolicy": "inherit"
+    }
+  ]
+}

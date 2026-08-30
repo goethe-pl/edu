@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "schemaVersion": 4,
+    "appVersion": "4.0.0",
+    "createdAt": "2026-08-20T08:00:00.000Z",
+    "updatedAt": "2026-08-28T08:00:00.000Z",
+    "localRevision": 12,
+    "clientId": "fixture-client-v4"
+  },
+  "settings": {
+    "theme": "dark",
+    "selectedProfile": "mixed-b1",
+    "newCardsPerDay": 7,
+    "targetMinutes": 15,
+    "audioMode": "pronunciation",
+    "topic": "praca",
+    "enabledDecks": ["nouns", "government", "sentences"],
+    "hints": "normal",
+    "onboardingSeen": true,
+    "autoSync": true
+  },
+  "progress": {
+    "noun-01": {"repetitions": 2, "ease": 2.5, "intervalDays": 3, "dueAt": 1788000000000, "attempts": 2, "correct": 2}
+  },
+  "activeSession": null,
+  "sessions": [],
+  "analytics": {"events": [], "experiment": {"optedIn": false}},
+  "recovery": {"serverRevision": 3, "status": "connected"}
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "goethe://schema/uri-catalog/v1",
+  "type": "object",
+  "required": ["version", "namespace", "entries"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "version": {"type": "string"},
+    "namespace": {"const": "goethe://"},
+    "entries": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": ["uri", "kind"],
+        "additionalProperties": false,
+        "properties": {
+          "uri": {"type": "string", "pattern": "^goethe://(command|event|query|feature|profile|schema|capability|state|device)/.+/v[0-9]+$"},
+          "kind": {"enum": ["command", "event", "query", "feature", "profile", "schema", "capability", "state", "device"]}
+        }
+      }
+    }
+  }
+}

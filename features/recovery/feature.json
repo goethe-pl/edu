@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/feature-package.schema.json",
+  "id": "recovery",
+  "uri": "goethe://feature/recovery/v1",
+  "version": "1.1.0",
+  "entry": "./index.js",
+  "enabledByDefault": true,
+  "dependsOn": [],
+  "provides": [
+    "goethe://capability/anonymous-recovery/v1"
+  ],
+  "consumes": [],
+  "commands": [
+    "goethe://command/recovery/status/v1"
+  ],
+  "events": [
+    "goethe://event/recovery/status/v1"
+  ]
+}

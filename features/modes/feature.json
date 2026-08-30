@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/feature-package.schema.json",
+  "id": "modes",
+  "uri": "goethe://feature/modes/v1",
+  "version": "1.1.0",
+  "entry": "./index.js",
+  "enabledByDefault": true,
+  "dependsOn": [
+    "dashboard"
+  ],
+  "provides": [
+    "goethe://capability/learning-modes/v1",
+    "goethe://capability/session-runner/v1"
+  ],
+  "consumes": [
+    "goethe://capability/day-plan/v1"
+  ],
+  "commands": [
+    "goethe://command/session/start/v1",
+    "goethe://command/session/update/v1",
+    "goethe://command/session/finish/v1",
+    "goethe://command/session/abandon/v1",
+    "goethe://command/card/reveal/v1",
+    "goethe://command/card/grade/v1"
+  ],
+  "events": [
+    "goethe://event/session/started/v1",
+    "goethe://event/session/finished/v1",
+    "goethe://event/card/graded/v1"
+  ]
+}

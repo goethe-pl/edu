@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/feature-package.schema.json",
+  "id": "example-feature",
+  "uri": "goethe://feature/example-feature/v1",
+  "version": "0.1.0",
+  "entry": "./index.js",
+  "enabledByDefault": false,
+  "dependsOn": [],
+  "provides": ["goethe://capability/example-feature/v1"],
+  "consumes": [],
+  "commands": [],
+  "events": []
+}

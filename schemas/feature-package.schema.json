@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "goethe://schema/feature-package/v1",
+  "title": "Goethe feature package",
+  "type": "object",
+  "required": ["id", "uri", "version", "entry", "dependsOn", "provides", "consumes", "commands", "events"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "uri": {"type": "string", "pattern": "^goethe://feature/[a-z0-9-]+/v[0-9]+$"},
+    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "entry": {"type": "string", "pattern": "^\\./.+\\.js$"},
+    "enabledByDefault": {"type": "boolean"},
+    "dependsOn": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"}},
+    "provides": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^goethe://capability/.+/v[0-9]+$"}},
+    "consumes": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^goethe://capability/.+/v[0-9]+$"}},
+    "commands": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^goethe://command/.+/v[0-9]+$"}},
+    "events": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^goethe://event/.+/v[0-9]+$"}}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/feature-package.schema.json",
+  "id": "analytics",
+  "uri": "goethe://feature/analytics/v1",
+  "version": "1.1.0",
+  "entry": "./index.js",
+  "enabledByDefault": true,
+  "dependsOn": [
+    "modes"
+  ],
+  "provides": [
+    "goethe://capability/local-analytics/v1",
+    "goethe://capability/session-summary/v1"
+  ],
+  "consumes": [
+    "goethe://capability/session-runner/v1"
+  ],
+  "commands": [
+    "goethe://command/analytics/reset/v1"
+  ],
+  "events": [
+    "goethe://event/card/graded/v1",
+    "goethe://event/session/finished/v1"
+  ]
+}

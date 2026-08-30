@@ -1,0 +1,92 @@
+{
+  "passed": 17,
+  "failed": 0,
+  "skipped": 0,
+  "tests": [
+    {
+      "name": "JSON parse",
+      "passed": true,
+      "detail": "29 plików JSON"
+    },
+    {
+      "name": "Cards schema",
+      "passed": true,
+      "detail": "data/cards-b1.json zgodny z schemas/cards.schema.json"
+    },
+    {
+      "name": "Profiles schema",
+      "passed": true,
+      "detail": "config/profiles.json zgodny z schemas/session-profiles.schema.json"
+    },
+    {
+      "name": "Cards contract",
+      "passed": true,
+      "detail": "60 unikalnych kart, talie {'nouns': 20, 'government': 20, 'sentences': 20}"
+    },
+    {
+      "name": "Profiles contract",
+      "passed": true,
+      "detail": "7 profili, polityki audio i interleaving poprawne"
+    },
+    {
+      "name": "Feature manifests",
+      "passed": true,
+      "detail": "root manifest + 8 pakietów"
+    },
+    {
+      "name": "Feature boundaries",
+      "passed": true,
+      "detail": "feature-boundaries: ok (8 pakietów, 11 capabilities)"
+    },
+    {
+      "name": "URI catalog",
+      "passed": true,
+      "detail": "74 unikalne URI"
+    },
+    {
+      "name": "PHP syntax",
+      "passed": true,
+      "detail": "9 plików PHP"
+    },
+    {
+      "name": "JavaScript syntax",
+      "passed": true,
+      "detail": "21 plików JS/MJS"
+    },
+    {
+      "name": "Node unit tests",
+      "passed": true,
+      "detail": "migration-tests: ok; session-engine-tests: ok; uri-registry-tests: ok"
+    },
+    {
+      "name": "PWA contract",
+      "passed": true,
+      "detail": "3 ikony, cache 37 referencji"
+    },
+    {
+      "name": "Runtime privacy",
+      "passed": true,
+      "detail": "brak zewnętrznych bibliotek, fontów i trackerów"
+    },
+    {
+      "name": "Release completeness",
+      "passed": true,
+      "detail": "17 wymaganych artefaktów"
+    },
+    {
+      "name": "PHP/HTTP smoke",
+      "passed": true,
+      "detail": "HTTP 42755: health ready, index OK"
+    },
+    {
+      "name": "API integration",
+      "passed": true,
+      "detail": "{\"ok\": true, \"checks\": [\"anonymous bootstrap\", \"cookie plus device-secret binding\", \"CSRF rejection\", \"state schema v5 save/load\", \"encrypted vault roundtrip\", \"revision conflict\", \"second revision\", \"device list\", \"origin rejection\", \"profile deletion\"]}"
+    },
+    {
+      "name": "Session simulations",
+      "passed": true,
+      "detail": "{\"simulation1\": {\"name\": \"SM-2: pięć ocen Dobre\", \"intervalDays\": [1, 3, 7, 21, 60], \"ok\": true}, \"simulation2\": {\"name\": \"Znowu i ponowienie w tej samej sesji\", \"sameSessionReturn\": true, \"nextGoodDays\": 1, \"ok\": true}, \"simulation3\": {\"name\": \"Mieszana B1: interleaving\", \"cards\": 18, \"deckOrder\": [\"nouns\", \"government\", \"sentences\", \"nouns\", \"government\", \"sentences\", \"nouns\", \"government\", \"sentences\"], \"activeFormats\": 4, \"ok\": true}}"
+    }
+  ]
+}

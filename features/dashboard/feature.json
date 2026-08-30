@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/feature-package.schema.json",
+  "id": "dashboard",
+  "uri": "goethe://feature/dashboard/v1",
+  "version": "1.1.0",
+  "entry": "./index.js",
+  "enabledByDefault": true,
+  "dependsOn": [],
+  "provides": [
+    "goethe://capability/day-plan/v1",
+    "goethe://capability/session-profile-selector/v1"
+  ],
+  "consumes": [],
+  "commands": [
+    "goethe://command/profile/select/v1",
+    "goethe://command/settings/change/v1"
+  ],
+  "events": [
+    "goethe://event/profile/selected/v1",
+    "goethe://event/settings/changed/v1"
+  ]
+}

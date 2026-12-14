@@ -1,0 +1,902 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/anonymous-recovery/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/anonymous-recovery/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/browser-tts/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/browser-tts/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/day-plan/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/day-plan/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/learning-modes/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/learning-modes/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/local-analytics/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/local-analytics/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/local-experiments/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/local-experiments/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/method-onboarding/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/method-onboarding/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/session-profile-selector/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/session-profile-selector/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/session-runner/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/session-runner/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/session-summary/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/session-summary/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://capability/topic-filter/v1",
+      "kind": "capability",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://capability/topic-filter/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/analytics/reset/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/analytics/reset/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/audio/play/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/audio/play/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/card/grade/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/card/grade/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/card/reveal/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/card/reveal/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/device/revoke/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/device/revoke/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/device/signals/update/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/device/signals/update/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/experiment/opt/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/experiment/opt/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/identity/bootstrap/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/identity/bootstrap/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/onboarding/complete/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/onboarding/complete/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/passkey/auth/finish/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/passkey/auth/finish/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/passkey/auth/options/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/passkey/auth/options/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/passkey/register/finish/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/passkey/register/finish/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/passkey/register/options/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/passkey/register/options/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/profile/delete/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/profile/delete/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/profile/select/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/profile/select/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/recovery/status/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/recovery/status/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/session/abandon/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/session/abandon/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/session/finish/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/session/finish/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/session/start/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/session/start/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/session/update/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/session/update/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/settings/change/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/settings/change/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://command/vault/save/v1",
+      "kind": "command",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://command/vault/save/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://device/id/v1",
+      "kind": "device",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://device/id/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://device/secret/v1",
+      "kind": "device",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://device/secret/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/analytics/reset/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/analytics/reset/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/audio/played/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/audio/played/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/card/graded/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/card/graded/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/card/revealed/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/card/revealed/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/experiment/choice/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/experiment/choice/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/onboarding/completed/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/onboarding/completed/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/profile/selected/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/profile/selected/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/recovery/status/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/recovery/status/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/session/abandoned/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/session/abandoned/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/session/finished/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/session/finished/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/session/started/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/session/started/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/session/updated/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/session/updated/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/settings/changed/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/settings/changed/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://event/state/replaced/v1",
+      "kind": "event",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://event/state/replaced/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://feature/analytics/v1",
+      "kind": "feature",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://feature/analytics/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://feature/audio/v1",
+      "kind": "feature",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://feature/audio/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://feature/dashboard/v1",
+      "kind": "feature",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://feature/dashboard/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://feature/experiments/v1",
+      "kind": "feature",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://feature/experiments/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://feature/modes/v1",
+      "kind": "feature",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://feature/modes/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://feature/onboarding/v1",
+      "kind": "feature",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://feature/onboarding/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://feature/recovery/v1",
+      "kind": "feature",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://feature/recovery/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://feature/topics/v1",
+      "kind": "feature",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://feature/topics/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://profile/session/active-recall/v1",
+      "kind": "profile",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://profile/session/active-recall/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://profile/session/mixed-b1/v1",
+      "kind": "profile",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://profile/session/mixed-b1/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://profile/session/office-silent/v1",
+      "kind": "profile",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://profile/session/office-silent/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://profile/session/pronunciation/v1",
+      "kind": "profile",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://profile/session/pronunciation/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://profile/session/receptive/v1",
+      "kind": "profile",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://profile/session/receptive/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://profile/session/standard-sm2/v1",
+      "kind": "profile",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://profile/session/standard-sm2/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://profile/session/thematic/v1",
+      "kind": "profile",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://profile/session/thematic/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://query/devices/list/v1",
+      "kind": "query",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://query/devices/list/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://query/vault/load/v1",
+      "kind": "query",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://query/vault/load/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://schema/card/v1",
+      "kind": "schema",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://schema/card/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://schema/event-envelope/v1",
+      "kind": "schema",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://schema/event-envelope/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://schema/feature-manifest/v1",
+      "kind": "schema",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://schema/feature-manifest/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://schema/feature-package/v1",
+      "kind": "schema",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://schema/feature-package/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://schema/session-profile/v1",
+      "kind": "schema",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://schema/session-profile/v1"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://schema/state/v4",
+      "kind": "schema",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://schema/state/v4"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://schema/state/v5",
+      "kind": "schema",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://schema/state/v5"
+    },
+    {
+      "content_sha256": "sha256:4395e5d56a7552bd46ab322cc62f25012ac8f4f4efd0a79fed90881a1e5af021",
+      "effects": [
+        "read"
+      ],
+      "id": "goethe://schema/uri-catalog/v1",
+      "kind": "schema",
+      "source_id": "EDU_ENTRIES",
+      "source_kind": "uri-function",
+      "source_path": "config/uri-catalog.json",
+      "uri": "goethe://schema/uri-catalog/v1"
+    }
+  ],
+  "entry_count": 74,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "GOETHE_URI_CATALOG_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "config/uri-catalog.registry.policy",
+  "spec_sha256": "sha256:d2d476f7817c9c5a758832d87e295401bb0128d49ce94c4f7119490df864f15c",
+  "target_schema": "wellmanifest.mcp/registry/v1",
+  "ttl": null
+}

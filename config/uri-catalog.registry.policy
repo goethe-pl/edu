@@ -1,0 +1,31 @@
+DOCUMENT GOETHE_PL_EDU_URI_CATALOG
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 registry rules for goethe-pl/edu URI catalog"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE EDU_ENTRIES
+  KIND = "uri-function"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "entries"
+  ROOTS = ["config/uri-catalog.json"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION GOETHE_URI_CATALOG_V1
+  SCHEMA = "wellmanifest.mcp/registry/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "config/generated/uri-catalog.projection.json"
+  ALSO_EMIT = ["toon@1"]
+  SORT_BY = ["uri"]
+END
+
+RULE REG-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE
+
+RULE REG-EDU-001 TYPE REQUIRED
+WHEN ENTRY.URI STARTS_WITH "goethe://"
+DO INCLUDE TARGET = GOETHE_URI_CATALOG_V1

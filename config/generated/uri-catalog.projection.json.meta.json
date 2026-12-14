@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:c3223fee0a6fb9885d82535b2fba773513ccb85016da2dcb1e38ce1a61c3797c",
+  "entryCount": 74,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:2b23336596dfba811054f424a708a7570ab439be2fa4b908726d4c60ebba673c",
+      "format": "toon@1",
+      "path": "config/generated/uri-catalog.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "GOETHE_URI_CATALOG_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:b5e0ebd614d0d64ea14ce92a4f0943340bc70ddd999aa1a1178ff9ddf9674001",
+  "source": "config/uri-catalog.registry.policy",
+  "specSha256": "sha256:d2d476f7817c9c5a758832d87e295401bb0128d49ce94c4f7119490df864f15c",
+  "target": "config/generated/uri-catalog.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.mcp/registry/v1"
+}
